@@ -35,7 +35,7 @@ The system was evaluated through unit, integration, system, acceptance, and perf
 
 - `design/` – System architecture and design materials
 - `documentation/` – Project reports and supporting documentation
-- `source code/` – Application code, templates, tests, and dependencies
+- `source-code/` – Application code, templates, tests, and dependencies
 
 ## Portfolio Deliverables
 
@@ -48,7 +48,7 @@ The system was evaluated through unit, integration, system, acceptance, and perf
 ## Running the Application
 
 1. Clone or download this repository.
-2. Open the `source code` folder.
+2. Open the `source-code` folder.
 3. Create and activate a Python virtual environment.
 4. Install the required packages:
 
