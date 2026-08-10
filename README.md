@@ -37,6 +37,14 @@ The system was evaluated through unit, integration, system, acceptance, and perf
 - `documentation/` – Project reports and supporting documentation
 - `source code/` – Application code, templates, tests, and dependencies
 
+## Portfolio Deliverables
+
+- [Application Source Code](source%20code/)
+- [System Design Materials](design/)
+- [Final Project Report](documentation/Phishing_Awareness_System_Part_C%20final.docx)
+- [System Testing and Maintenance Plan](documentation/Week_7_Parts_A_B_System_Testing%20final.docx)
+- [Initial System Design Document](documentation/System%20Design%20Document.docx)
+
 ## Running the Application
 
 1. Clone or download this repository.
