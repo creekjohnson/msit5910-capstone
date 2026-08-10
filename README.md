@@ -39,11 +39,11 @@ The system was evaluated through unit, integration, system, acceptance, and perf
 
 ## Portfolio Deliverables
 
-- [Application Source Code](source%20code/)
-- [System Design Materials](design/)
-- [Final Project Report](documentation/Phishing_Awareness_System_Part_C%20final.docx)
-- [System Testing and Maintenance Plan](documentation/Week_7_Parts_A_B_System_Testing%20final.docx)
-- [Initial System Design Document](documentation/System%20Design%20Document.docx)
+- [Application Source Code](https://github.com/creekjohnson/msit5910-capstone/tree/main/source%20code)
+- [System Design Materials](https://github.com/creekjohnson/msit5910-capstone/tree/main/design)
+- [Final Project Report](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/Phishing_Awareness_System_Part_C%20final.docx)
+- [System Testing and Maintenance Plan](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/Week_7_Parts_A_B_System_Testing%20final.docx)
+- [Initial System Design Document](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/System%20Design%20Document.docx)
 
 ## Running the Application
 
