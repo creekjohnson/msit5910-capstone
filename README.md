@@ -43,7 +43,7 @@ The system was evaluated through unit, integration, system, acceptance, and perf
 - [Initial System Design Document](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/System%20Architecture%20Blueprint%20and%20Version%20Control%20Overview.docx)
 - [Final Project Report](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/Phishing_Awareness_System_Part_C%20final.docx)
 - [System Testing and Maintenance Plan](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/Week_7_Parts_A_B_System_Testing%20final.docx)
-- [Initial System Design Document](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/System%20Design%20Document.docx)
+- [Initial System Design Document](https://github.com/creekjohnson/msit5910-capstone/blob/main/documentation/System%20Architecture%20Blueprint%20and%20Version%20Control%20Overview.docx)
 
 ## Running the Application
 
